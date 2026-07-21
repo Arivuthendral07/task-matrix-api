@@ -21,7 +21,7 @@ A RESTful backend API built with Python and Django designed to manage tasks and 
 
 * **Language:** Python 3.x
 * **Framework:** Django / Django REST Framework
-* **Database:** SQLite (Development) / PostgreSQL (Production)
+* **Database:** SQLite (Default Django SQLite database)
 
 ---
 
